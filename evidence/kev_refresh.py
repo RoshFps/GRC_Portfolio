@@ -28,13 +28,28 @@ GROUPS = {
     "IoT and network devices": ("R16", ["D-Link", "TP-Link", "NETGEAR", "QNAP", "MikroTik", "Mitel"]),
 }
 
-# try cisa.gov first, then the GitHub mirror
+# Try CISA first, then the GitHub mirror. Do not continue with an
+# undefined or structurally invalid response if both feeds are unavailable.
+data = None
+last_error = None
 for url in URLS:
     try:
-        data = json.load(urllib.request.urlopen(url, timeout=60))
+        with urllib.request.urlopen(url, timeout=60) as response:
+            candidate = json.load(response)
+        if (
+            not isinstance(candidate, dict)
+            or not isinstance(candidate.get("vulnerabilities"), list)
+            or not isinstance(candidate.get("catalogVersion"), str)
+        ):
+            raise ValueError("KEV response has an invalid structure")
+        data = candidate
         break
-    except Exception as e:
-        print("could not get", url, e)
+    except Exception as exc:
+        last_error = exc
+        print("could not get", url, exc)
+
+if data is None:
+    raise RuntimeError("Could not retrieve a valid CISA KEV catalogue from either source.") from last_error
 
 vulns = data["vulnerabilities"]
 ransom = [v for v in vulns if v["knownRansomwareCampaignUse"] == "Known"]
@@ -47,7 +62,7 @@ lines = [
     f"Catalogue version {data['catalogVersion']}",
     "",
     f"Entries: {len(vulns)}",
-    f"Used by ransomware: {len(ransom)} ({len(ransom) / len(vulns):.0%})",
+    f"Used by ransomware: {len(ransom)} ({len(ransom) / len(vulns):.0%})" if vulns else "Used by ransomware: 0 (0%)",
     "",
     "Added per year (all / ransomware):",
 ]
