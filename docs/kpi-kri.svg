@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 815" width="1000" height="815" role="img" aria-label="KPI and KRI dashboard"><title>KPI and KRI dashboard</title><style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;white-space:pre}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style><rect width="1000" height="815" fill="#f5f7f9"/><rect x="0" y="0" width="1000" height="815" fill="#f5f7f9"/>
+<text x="18" y="50.8" font-size="25" font-weight="700" fill="#1d2430" textLength="277.2">KPI and KRI dashboard</text>
+<text x="18" y="92.3" font-size="15" fill="#5a6474" textLength="471.5">As of 2026-12-22. Data from the risk register, the SoA and the BIA.</text>
+<text x="18" y="148.8" font-size="18" font-weight="700" fill="#1d2430" textLength="318.9">KPIs: how the security work is going</text>
+<rect x="18" y="166" width="964" height="184.5" fill="#ffffff"/>
+<rect x="18" y="166" width="557.5" height="34" fill="#eef1f5"/>
+<rect x="18" y="199" width="557.5" height="1" fill="#d8dee6"/>
+<text x="28" y="186.6" font-size="13" font-weight="700" fill="#1d2430" textLength="56.7">Indicator</text>
+<rect x="575.5" y="166" width="107.5" height="34" fill="#eef1f5"/>
+<rect x="575.5" y="199" width="107.5" height="1" fill="#d8dee6"/>
+<text x="585.5" y="186.6" font-size="13" font-weight="700" fill="#1d2430" textLength="28.8">Now</text>
+<rect x="683" y="166" width="136.8" height="34" fill="#eef1f5"/>
+<rect x="683" y="199" width="136.8" height="1" fill="#d8dee6"/>
+<text x="693" y="186.6" font-size="13" font-weight="700" fill="#1d2430" textLength="41">Target</text>
+<rect x="819.7" y="166" width="162.3" height="34" fill="#eef1f5"/>
+<rect x="819.7" y="199" width="162.3" height="1" fill="#d8dee6"/>
+<text x="829.7" y="186.6" font-size="13" font-weight="700" fill="#1d2430" textLength="40">Result</text>
+<rect x="18" y="236.5" width="557.5" height="1" fill="#d8dee6"/>
+<text x="28" y="223.3" font-size="15" fill="#1d2430" textLength="215">Open risks with the fix on time</text>
+<rect x="575.5" y="236.5" width="107.5" height="1" fill="#d8dee6"/>
+<text x="585.5" y="223.3" font-size="15" fill="#1d2430" textLength="33.2">65%</text>
+<rect x="683" y="236.5" width="136.8" height="1" fill="#d8dee6"/>
+<text x="693" y="223.3" font-size="15" fill="#1d2430" textLength="57.5">&gt;= 80%</text>
+<rect x="819.7" y="236.5" width="162.3" height="1" fill="#d8dee6"/>
+<rect x="829.7" y="208.5" width="72" height="21.5" rx="4" fill="#c00000"/>
+<text x="840.9" y="223.1" font-size="13" fill="#ffffff" textLength="49.6">ACTION</text>
+<rect x="18" y="274" width="557.5" height="1" fill="#d8dee6"/>
+<text x="28" y="260.8" font-size="15" fill="#1d2430" textLength="266.6">Applicable controls fully implemented</text>
+<rect x="575.5" y="274" width="107.5" height="1" fill="#d8dee6"/>
+<text x="585.5" y="260.8" font-size="15" fill="#1d2430" textLength="33.2">23%</text>
+<rect x="683" y="274" width="136.8" height="1" fill="#d8dee6"/>
+<text x="693" y="260.8" font-size="15" fill="#1d2430" textLength="57.4">&gt;= 50%</text>
+<rect x="819.7" y="274" width="162.3" height="1" fill="#d8dee6"/>
+<rect x="829.7" y="246" width="72" height="21.5" rx="4" fill="#c00000"/>
+<text x="840.9" y="260.6" font-size="13" fill="#ffffff" textLength="49.6">ACTION</text>
+<rect x="18" y="311.5" width="557.5" height="1" fill="#d8dee6"/>
+<text x="28" y="298.3" font-size="15" fill="#1d2430" textLength="296.1">Applicable controls at least partly in place</text>
+<rect x="575.5" y="311.5" width="107.5" height="1" fill="#d8dee6"/>
+<text x="585.5" y="298.3" font-size="15" fill="#1d2430" textLength="33.5">80%</text>
+<rect x="683" y="311.5" width="136.8" height="1" fill="#d8dee6"/>
+<text x="693" y="298.3" font-size="15" fill="#1d2430" textLength="57.5">&gt;= 80%</text>
+<rect x="819.7" y="311.5" width="162.3" height="1" fill="#d8dee6"/>
+<rect x="829.7" y="283.5" width="72" height="21.5" rx="4" fill="#c6efce"/>
+<text x="856.4" y="298.1" font-size="13" fill="#1d2430" textLength="18.7">OK</text>
+<rect x="18" y="349" width="557.5" height="1" fill="#d8dee6"/>
+<text x="28" y="335.8" font-size="15" fill="#1d2430" textLength="119.7">BIA actions done</text>
+<rect x="575.5" y="349" width="107.5" height="1" fill="#d8dee6"/>
+<text x="585.5" y="335.8" font-size="15" fill="#1d2430" textLength="40.9">0 of 7</text>
+<rect x="683" y="349" width="136.8" height="1" fill="#d8dee6"/>
+<text x="693" y="335.8" font-size="15" fill="#1d2430" textLength="15.7">all</text>
+<rect x="819.7" y="349" width="162.3" height="1" fill="#d8dee6"/>
+<rect x="829.7" y="321" width="72" height="21.5" rx="4" fill="#c00000"/>
+<text x="840.9" y="335.6" font-size="13" fill="#ffffff" textLength="49.6">ACTION</text>
+<text x="18" y="400.3" font-size="18" font-weight="700" fill="#1d2430" textLength="173.9">KRIs: warning signs</text>
+<rect x="18" y="417.5" width="964" height="297" fill="#ffffff"/>
+<rect x="18" y="417.5" width="622.6" height="34" fill="#eef1f5"/>
+<rect x="18" y="450.5" width="622.6" height="1" fill="#d8dee6"/>
+<text x="28" y="438.1" font-size="13" font-weight="700" fill="#1d2430" textLength="56.7">Indicator</text>
+<rect x="640.6" y="417.5" width="81.8" height="34" fill="#eef1f5"/>
+<rect x="640.6" y="450.5" width="81.8" height="1" fill="#d8dee6"/>
+<text x="650.6" y="438.1" font-size="13" font-weight="700" fill="#1d2430" textLength="28.8">Now</text>
+<rect x="722.4" y="417.5" width="105.3" height="34" fill="#eef1f5"/>
+<rect x="722.4" y="450.5" width="105.3" height="1" fill="#d8dee6"/>
+<text x="732.4" y="438.1" font-size="13" font-weight="700" fill="#1d2430" textLength="41">Target</text>
+<rect x="827.7" y="417.5" width="154.3" height="34" fill="#eef1f5"/>
+<rect x="827.7" y="450.5" width="154.3" height="1" fill="#d8dee6"/>
+<text x="837.7" y="438.1" font-size="13" font-weight="700" fill="#1d2430" textLength="40">Result</text>
+<rect x="18" y="488" width="622.6" height="1" fill="#d8dee6"/>
+<text x="28" y="474.8" font-size="15" fill="#1d2430" textLength="319">Open risks above appetite (before treatment)</text>
+<rect x="640.6" y="488" width="81.8" height="1" fill="#d8dee6"/>
+<text x="650.6" y="474.8" font-size="15" fill="#1d2430" textLength="15.4">13</text>
+<rect x="722.4" y="488" width="105.3" height="1" fill="#d8dee6"/>
+<text x="732.4" y="474.8" font-size="15" fill="#1d2430" textLength="33.2">&lt;= 5</text>
+<rect x="827.7" y="488" width="154.3" height="1" fill="#d8dee6"/>
+<rect x="837.7" y="460" width="72" height="21.5" rx="4" fill="#c00000"/>
+<text x="848.8" y="474.6" font-size="13" fill="#ffffff" textLength="49.6">ACTION</text>
+<rect x="18" y="525.5" width="622.6" height="1" fill="#d8dee6"/>
+<text x="28" y="512.3" font-size="15" fill="#1d2430" textLength="283.8">Risks still above appetite after treatment</text>
+<rect x="640.6" y="525.5" width="81.8" height="1" fill="#d8dee6"/>
+<text x="650.6" y="512.3" font-size="15" fill="#1d2430" textLength="9.5">0</text>
+<rect x="722.4" y="525.5" width="105.3" height="1" fill="#d8dee6"/>
+<text x="732.4" y="512.3" font-size="15" fill="#1d2430" textLength="9.5">0</text>
+<rect x="827.7" y="525.5" width="154.3" height="1" fill="#d8dee6"/>
+<rect x="837.7" y="497.5" width="72" height="21.5" rx="4" fill="#c6efce"/>
+<text x="864.3" y="512" font-size="13" fill="#1d2430" textLength="18.7">OK</text>
+<rect x="18" y="563" width="622.6" height="1" fill="#d8dee6"/>
+<text x="28" y="549.8" font-size="15" fill="#1d2430" textLength="263.6">Overdue fixes on high or critical risks</text>
+<rect x="640.6" y="563" width="81.8" height="1" fill="#d8dee6"/>
+<text x="650.6" y="549.8" font-size="15" fill="#1d2430" textLength="9.3">6</text>
+<rect x="722.4" y="563" width="105.3" height="1" fill="#d8dee6"/>
+<text x="732.4" y="549.8" font-size="15" fill="#1d2430" textLength="9.5">0</text>
+<rect x="827.7" y="563" width="154.3" height="1" fill="#d8dee6"/>
+<rect x="837.7" y="535" width="72" height="21.5" rx="4" fill="#c00000"/>
+<text x="848.8" y="549.5" font-size="13" fill="#ffffff" textLength="49.6">ACTION</text>
+<rect x="18" y="600.5" width="622.6" height="1" fill="#d8dee6"/>
+<text x="28" y="587.3" font-size="15" fill="#1d2430" textLength="189.4">Longest overdue fix (days)</text>
+<rect x="640.6" y="600.5" width="81.8" height="1" fill="#d8dee6"/>
+<text x="650.6" y="587.3" font-size="15" fill="#1d2430" textLength="25.5">144</text>
+<rect x="722.4" y="600.5" width="105.3" height="1" fill="#d8dee6"/>
+<text x="732.4" y="587.3" font-size="15" fill="#1d2430" textLength="42.8">&lt;= 30</text>
+<rect x="827.7" y="600.5" width="154.3" height="1" fill="#d8dee6"/>
+<rect x="837.7" y="572.5" width="72" height="21.5" rx="4" fill="#c00000"/>
+<text x="848.8" y="587" font-size="13" fill="#ffffff" textLength="49.6">ACTION</text>
+<rect x="18" y="638" width="622.6" height="1" fill="#d8dee6"/>
+<text x="28" y="624.8" font-size="15" fill="#1d2430" textLength="351.2">Risks where half or more of the controls are weak</text>
+<rect x="640.6" y="638" width="81.8" height="1" fill="#d8dee6"/>
+<text x="650.6" y="624.8" font-size="15" fill="#1d2430" textLength="9.7">4</text>
+<rect x="722.4" y="638" width="105.3" height="1" fill="#d8dee6"/>
+<text x="732.4" y="624.8" font-size="15" fill="#1d2430" textLength="33.2">&lt;= 2</text>
+<rect x="827.7" y="638" width="154.3" height="1" fill="#d8dee6"/>
+<rect x="837.7" y="610" width="72" height="21.5" rx="4" fill="#c00000"/>
+<text x="848.8" y="624.5" font-size="13" fill="#ffffff" textLength="49.6">ACTION</text>
+<rect x="18" y="675.5" width="622.6" height="1" fill="#d8dee6"/>
+<text x="28" y="662.3" font-size="15" fill="#1d2430" textLength="317.2">Exam system recovery gap (hours over RTO)</text>
+<rect x="640.6" y="675.5" width="81.8" height="1" fill="#d8dee6"/>
+<text x="650.6" y="662.3" font-size="15" fill="#1d2430" textLength="19">48</text>
+<rect x="722.4" y="675.5" width="105.3" height="1" fill="#d8dee6"/>
+<text x="732.4" y="662.3" font-size="15" fill="#1d2430" textLength="9.5">0</text>
+<rect x="827.7" y="675.5" width="154.3" height="1" fill="#d8dee6"/>
+<rect x="837.7" y="647.5" width="72" height="21.5" rx="4" fill="#c00000"/>
+<text x="848.8" y="662" font-size="13" fill="#ffffff" textLength="49.6">ACTION</text>
+<rect x="18" y="713" width="622.6" height="1" fill="#d8dee6"/>
+<text x="28" y="699.8" font-size="15" fill="#1d2430" textLength="263.5">Exam data loss gap (hours over RPO)</text>
+<rect x="640.6" y="713" width="81.8" height="1" fill="#d8dee6"/>
+<text x="650.6" y="699.8" font-size="15" fill="#1d2430" textLength="18.4">23</text>
+<rect x="722.4" y="713" width="105.3" height="1" fill="#d8dee6"/>
+<text x="732.4" y="699.8" font-size="15" fill="#1d2430" textLength="9.5">0</text>
+<rect x="827.7" y="713" width="154.3" height="1" fill="#d8dee6"/>
+<rect x="837.7" y="685" width="72" height="21.5" rx="4" fill="#c00000"/>
+<text x="848.8" y="699.5" font-size="13" fill="#ffffff" textLength="49.6">ACTION</text>
+<text x="18" y="745.3" font-size="15" fill="#0b5cad" textLength="109.4">Risk dashboard</text></svg>
