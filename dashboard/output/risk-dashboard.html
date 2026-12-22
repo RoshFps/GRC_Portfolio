@@ -1,20 +1,67 @@
 <!doctype html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Risk dashboard</title>
 <style>
-body { font-family: Arial; max-width: 900px; margin: 20px auto; padding: 0 16px; }
-img { width: 100%; }
-table { border-collapse: collapse; }
-td, th { border: 1px solid black; padding: 4px 8px; text-align: left; }
+:root { --ink: #1d2430; --dim: #5a6474; --line: #d8dee6; --bg: #f5f7f9; --card: #ffffff; --link: #0b5cad; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, Arial, sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 24px 18px 48px; }
+h1 { font-size: 25px; margin: 0; } h2 { font-size: 18px; margin: 30px 0 10px; }
+.dim { color: var(--dim); } a { color: var(--link); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 16px; }
+.tile, .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+.tile b { display: block; font-size: 25px; font-variant-numeric: tabular-nums; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; background: var(--card); }
+th, td { border-bottom: 1px solid var(--line); padding: 7px 10px; text-align: left; vertical-align: top; }
+th { background: #eef1f5; font-size: 13px; }
+.tag { display: inline-block; min-width: 72px; padding: 1px 8px; border-radius: 4px; text-align: center; font-size: 13px; white-space: nowrap; }
+.filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 10px; }
+input[type=search], select { font: inherit; padding: 6px 9px; border: 1px solid #8d98a7; border-radius: 6px; background: #fff; color: inherit; }
+input[type=search] { min-width: 230px; }
+img { width: 100%; height: auto; display: block; }
 </style>
+</head>
+<body><main>
 <h1>Risk dashboard</h1>
-<p>As of 2026-11-21. Source: saarland-university-risk-register.xlsx</p>
-<table><tr><td>Risks</td><td>18</td></tr><tr><td>Open</td><td>17</td></tr><tr><td>Overdue</td><td>5</td></tr><tr><td>High or critical before</td><td>13</td></tr><tr><td>High or critical after</td><td>0</td></tr></table>
+<p class="dim">As of 2026-12-22. Source: saarland-university-risk-register.xlsx</p>
+<div class="tiles"><div class="tile"><b>18</b><span class="dim">Risks</span></div><div class="tile"><b>17</b><span class="dim">Open</span></div><div class="tile"><b>6</b><span class="dim">Overdue</span></div><div class="tile"><b>13</b><span class="dim">High or critical before</span></div><div class="tile"><b>0</b><span class="dim">High or critical after</span></div></div>
+<h2>Risks</h2>
+<div class="filters">
+<input type="search" id="find" placeholder="Search risk, owner or status" aria-label="Search risks">
+<label>Rating before treatment <select id="level"><option value="">All</option><option>Critical</option><option>High</option><option>Medium</option><option>Low</option></select></label>
+<label><input type="checkbox" id="late"> Overdue only</label>
+<span class="dim" id="count" role="status"></span>
+</div>
+<div class="scroll"><table id="risks">
+<thead><tr><th>ID</th><th>Risk</th><th>Owner</th><th>Before</th><th>After</th><th>Status</th><th>Fix due</th></tr></thead>
+<tbody><tr data-rating="Critical" data-late="0"><td>R01</td><td>Ransomware on central IT infrastructure</td><td>Head of University IT Centre (HIZ)</td><td><span class="tag" style="background:#C00000;color:#ffffff">20 Critical</span></td><td><span class="tag" style="background:#FFE699;color:#1d2430">8 Medium</span></td><td>In progress</td><td>2026-12-31</td></tr><tr data-rating="Critical" data-late="1"><td>R06</td><td>Unpatched servers run by institutes (shadow IT)</td><td>CISO</td><td><span class="tag" style="background:#C00000;color:#ffffff">16 Critical</span></td><td><span class="tag" style="background:#FFE699;color:#1d2430">6 Medium</span></td><td>Open</td><td>2026-07-31 (144 days late)</td></tr><tr data-rating="Critical" data-late="1"><td>R15</td><td>Attacks detected too late</td><td>CISO</td><td><span class="tag" style="background:#C00000;color:#ffffff">16 Critical</span></td><td><span class="tag" style="background:#FFE699;color:#1d2430">6 Medium</span></td><td>In progress</td><td>2026-09-15 (98 days late)</td></tr><tr data-rating="Critical" data-late="1"><td>R02</td><td>Phishing and theft of staff or student credentials</td><td>CISO</td><td><span class="tag" style="background:#C00000;color:#ffffff">15 Critical</span></td><td><span class="tag" style="background:#FFE699;color:#1d2430">6 Medium</span></td><td>In progress</td><td>2026-09-30 (83 days late)</td></tr><tr data-rating="Critical" data-late="0"><td>R03</td><td>Leak of sensitive research data</td><td>Vice President for Research</td><td><span class="tag" style="background:#C00000;color:#ffffff">15 Critical</span></td><td><span class="tag" style="background:#FFE699;color:#1d2430">8 Medium</span></td><td>Planned</td><td>2027-03-31</td></tr><tr data-rating="High" data-late="1"><td>R04</td><td>Loss or theft of laptops and mobile devices</td><td>CISO</td><td><span class="tag" style="background:#F4B183;color:#1d2430">12 High</span></td><td><span class="tag" style="background:#C6EFCE;color:#1d2430">4 Low</span></td><td>In progress</td><td>2026-08-31 (113 days late)</td></tr><tr data-rating="High" data-late="1"><td>R09</td><td>Accounts not removed after people leave</td><td>Director of Human Resources</td><td><span class="tag" style="background:#F4B183;color:#1d2430">12 High</span></td><td><span class="tag" style="background:#C6EFCE;color:#1d2430">4 Low</span></td><td>In progress</td><td>2026-11-30 (22 days late)</td></tr><tr data-rating="High" data-late="0"><td>R10</td><td>Personal data exposed through misconfigured file sharing</td><td>Data Protection Officer</td><td><span class="tag" style="background:#F4B183;color:#1d2430">12 High</span></td><td><span class="tag" style="background:#FFE699;color:#1d2430">6 Medium</span></td><td>Planned</td><td>2027-01-31</td></tr><tr data-rating="High" data-late="0"><td>R11</td><td>Espionage targeting research and knowledge transfer</td><td>Vice President for Research</td><td><span class="tag" style="background:#F4B183;color:#1d2430">12 High</span></td><td><span class="tag" style="background:#FFE699;color:#1d2430">6 Medium</span></td><td>Open</td><td>2027-06-30</td></tr><tr data-rating="High" data-late="0"><td>R16</td><td>Insecure lab equipment and building systems on the campus network</td><td>Head of Facilities Management</td><td><span class="tag" style="background:#F4B183;color:#1d2430">12 High</span></td><td><span class="tag" style="background:#FFE699;color:#1d2430">6 Medium</span></td><td>Open</td><td>2027-06-30</td></tr><tr data-rating="High" data-late="0"><td>R18</td><td>Confidential data entered into public AI tools</td><td>Data Protection Officer</td><td><span class="tag" style="background:#F4B183;color:#1d2430">12 High</span></td><td><span class="tag" style="background:#C6EFCE;color:#1d2430">4 Low</span></td><td>In progress</td><td>2026-12-31</td></tr><tr data-rating="High" data-late="0"><td>R08</td><td>Misuse of privileged administrator accounts</td><td>Head of University IT Centre (HIZ)</td><td><span class="tag" style="background:#F4B183;color:#1d2430">10 High</span></td><td><span class="tag" style="background:#C6EFCE;color:#1d2430">4 Low</span></td><td>Open</td><td>2027-03-31</td></tr><tr data-rating="High" data-late="1"><td>R12</td><td>Fire, water or power failure in the data centre</td><td>Head of Facilities Management</td><td><span class="tag" style="background:#F4B183;color:#1d2430">10 High</span></td><td><span class="tag" style="background:#C6EFCE;color:#1d2430">4 Low</span></td><td>In progress</td><td>2026-10-31 (52 days late)</td></tr><tr data-rating="Medium" data-late="0"><td>R13</td><td>Denial-of-service attack on website and network</td><td>Head of University IT Centre (HIZ)</td><td><span class="tag" style="background:#FFE699;color:#1d2430">9 Medium</span></td><td><span class="tag" style="background:#FFE699;color:#1d2430">9 Medium</span></td><td>Accepted</td><td>2026-06-30</td></tr><tr data-rating="Medium" data-late="0"><td>R14</td><td>Insecure software developed in-house</td><td>CISO</td><td><span class="tag" style="background:#FFE699;color:#1d2430">9 Medium</span></td><td><span class="tag" style="background:#C6EFCE;color:#1d2430">4 Low</span></td><td>Planned</td><td>2027-04-30</td></tr><tr data-rating="Medium" data-late="0"><td>R17</td><td>Loss of key IT staff and knowledge</td><td>Head of University IT Centre (HIZ)</td><td><span class="tag" style="background:#FFE699;color:#1d2430">9 Medium</span></td><td><span class="tag" style="background:#C6EFCE;color:#1d2430">4 Low</span></td><td>Planned</td><td>2027-03-31</td></tr><tr data-rating="Medium" data-late="0"><td>R05</td><td>Outage of a critical IT or network supplier</td><td>Head of University IT Centre (HIZ)</td><td><span class="tag" style="background:#FFE699;color:#1d2430">8 Medium</span></td><td><span class="tag" style="background:#FFE699;color:#1d2430">6 Medium</span></td><td>Open</td><td>2027-01-31</td></tr><tr data-rating="Medium" data-late="0"><td>R07</td><td>Campus management system failure during enrolment or exam registration</td><td>Head of Student Services</td><td><span class="tag" style="background:#FFE699;color:#1d2430">8 Medium</span></td><td><span class="tag" style="background:#C6EFCE;color:#1d2430">3 Low</span></td><td>Planned</td><td>2027-02-28</td></tr></tbody></table></div>
 <h2>Heatmap</h2>
-<img src="heatmap.png">
+<div class="card"><img src="heatmap.png" alt="Likelihood and impact of each risk, before and after treatment"></div>
 <h2>Before and after treatment</h2>
-<img src="movement.png">
+<div class="card"><img src="movement.png" alt="Score of each risk before and after treatment, with the risk appetite line"></div>
 <h2>Open risks per owner</h2>
-<img src="owners.png">
-<h2>Overdue fixes</h2>
-<table><tr><th>ID</th><th>Risk</th><th>Owner</th><th>Due</th><th>Days late</th></tr><tr><td>R06</td><td>Unpatched servers run by institutes (shadow IT)</td><td>CISO</td><td>2026-07-31</td><td>113</td></tr><tr><td>R04</td><td>Loss or theft of laptops and mobile devices</td><td>CISO</td><td>2026-08-31</td><td>82</td></tr><tr><td>R15</td><td>Attacks detected too late</td><td>CISO</td><td>2026-09-15</td><td>67</td></tr><tr><td>R02</td><td>Phishing and theft of staff or student credentials</td><td>CISO</td><td>2026-09-30</td><td>52</td></tr><tr><td>R12</td><td>Fire, water or power failure in the data centre</td><td>Head of Facilities Management</td><td>2026-10-31</td><td>21</td></tr></table>
+<div class="card"><img src="owners.png" alt="Number of open risks per owner"></div>
+<p><a href="kpi-kri.html">KPI and KRI dashboard</a></p>
+<script>
+const box = document.getElementById("find"), level = document.getElementById("level"), late = document.getElementById("late");
+const rows = [...document.querySelectorAll("#risks tbody tr")];
+function filter() {
+  const words = box.value.toLowerCase().trim();
+  let shown = 0;
+  for (const row of rows) {
+    const show = row.textContent.toLowerCase().includes(words)
+      && (!level.value || row.dataset.rating === level.value) && (!late.checked || row.dataset.late === "1");
+    row.hidden = !show;
+    shown += show;
+  }
+  document.getElementById("count").textContent = shown + " of " + rows.length + " risks";
+}
+for (const input of [box, level, late]) input.addEventListener("input", filter);
+filter();
+</script>
+</main></body>
+</html>
