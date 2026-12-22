@@ -10,9 +10,12 @@
 import re
 import sys
 from datetime import date, datetime
+from html import escape
 from pathlib import Path
 
 from openpyxl import load_workbook
+
+from page import page, tag
 
 here = Path(__file__).parent
 root = here.parent
@@ -95,28 +98,22 @@ kris = [
 
 
 def table(rows):
-    lines = "".join(f"<tr><td>{n}</td><td>{v}</td><td>{t}</td><td>{'OK' if ok else '<b>ACTION</b>'}</td></tr>"
-                    for n, v, t, ok in rows)
-    return f"<table><tr><th>Indicator</th><th>Now</th><th>Target</th><th></th></tr>{lines}</table>"
+    lines = "".join(
+        f"<tr><td>{escape(n)}</td><td>{escape(str(v))}</td><td>{escape(t)}</td>"
+        f"<td>{tag('OK', '#C6EFCE') if ok else tag('ACTION', '#C00000', '#ffffff')}</td></tr>"
+        for n, v, t, ok in rows)
+    return ('<div class="scroll"><table><thead><tr><th>Indicator</th><th>Now</th><th>Target</th><th>Result</th></tr></thead>'
+            f"<tbody>{lines}</tbody></table></div>")
 
 
-html = f"""<!doctype html>
-<meta charset="utf-8">
-<title>KPI and KRI dashboard</title>
-<style>
-body {{ font-family: Arial; max-width: 800px; margin: 20px auto; padding: 0 16px; }}
-table {{ border-collapse: collapse; width: 100%; }}
-td, th {{ border: 1px solid black; padding: 4px 8px; text-align: left; }}
-</style>
-<h1>KPI and KRI dashboard</h1>
-<p>As of {today}. Data from the risk register, the SoA and the BIA.</p>
-<h2>KPIs: how the security work is going</h2>
+body = f"""<h2>KPIs: how the security work is going</h2>
 {table(kpis)}
 <h2>KRIs: warning signs</h2>
 {table(kris)}
-"""
+<p><a href="risk-dashboard.html">Risk dashboard</a></p>"""
 (here / "output").mkdir(exist_ok=True)
-(here / "output" / "kpi-kri.html").write_text(html)
+(here / "output" / "kpi-kri.html").write_text(
+    page("KPI and KRI dashboard", f"As of {today}. Data from the risk register, the SoA and the BIA.", body), encoding="utf-8")
 
 for name, value, target, ok in kpis + kris:
     print(f"{'OK    ' if ok else 'ACTION'}  {name}: {value} (target {target})")
