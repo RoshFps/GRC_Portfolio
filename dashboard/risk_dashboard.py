@@ -1,4 +1,5 @@
-# Risk dashboard: reads the risk register and makes 3 charts and an HTML page.
+# Risk dashboard: reads the risk register and makes 3 charts and an HTML page
+# with a risk table you can search and filter.
 # Scores, rating bands and the risk appetite all come from the workbook, so
 # after editing the register just run it again.
 #
@@ -8,12 +9,15 @@
 
 import sys
 from datetime import date, datetime
+from html import escape
 from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from openpyxl import load_workbook
+
+from page import page, tag
 
 here = Path(__file__).parent
 register = here.parent / "risk-register" / "saarland-university-risk-register.xlsx"
@@ -50,7 +54,7 @@ for row in wb["Risk Register"].iter_rows(min_row=5, values_only=True):
         "id": row[0], "title": row[1], "owner": row[5].replace("Chief Information Security Officer (CISO)", "CISO"),
         "before": row[6] * row[7], "after": row[18] * row[19],
         "pos_before": (row[6], row[7]), "pos_after": (row[18], row[19]),
-        "due": due, "open": is_open,
+        "due": due, "open": is_open, "status": row[14],
         "late": (today - due).days if is_open and due < today else 0,
     })
 
@@ -99,30 +103,60 @@ kpis = [("Risks", len(risks)),
         ("Overdue", len(late)),
         ("High or critical before", sum(r["before"] >= appetite for r in risks)),
         ("High or critical after", sum(r["after"] >= appetite for r in risks))]
-kpi_rows = "".join(f"<tr><td>{k}</td><td>{v}</td></tr>" for k, v in kpis)
-late_rows = "".join(f"<tr><td>{r['id']}</td><td>{r['title']}</td><td>{r['owner']}</td>"
-                    f"<td>{r['due']}</td><td>{r['late']}</td></tr>" for r in late)
+tiles = "".join(f'<div class="tile"><b>{v}</b><span class="dim">{k}</span></div>' for k, v in kpis)
 
-html = f"""<!doctype html>
-<meta charset="utf-8">
-<title>Risk dashboard</title>
-<style>
-body {{ font-family: Arial; max-width: 900px; margin: 20px auto; padding: 0 16px; }}
-img {{ width: 100%; }}
-table {{ border-collapse: collapse; }}
-td, th {{ border: 1px solid black; padding: 4px 8px; text-align: left; }}
-</style>
-<h1>Risk dashboard</h1>
-<p>As of {today}. Source: {register.name}</p>
-<table>{kpi_rows}</table>
-<h2>Heatmap</h2>
-<img src="heatmap.png">
-<h2>Before and after treatment</h2>
-<img src="movement.png">
-<h2>Open risks per owner</h2>
-<img src="owners.png">
-<h2>Overdue fixes</h2>
-<table><tr><th>ID</th><th>Risk</th><th>Owner</th><th>Due</th><th>Days late</th></tr>{late_rows}</table>
+
+def score(value):
+    name = rating(value)
+    return tag(f"{value} {name}", COLOURS[name], "#ffffff" if name == "Critical" else "#1d2430")
+
+
+# worst risks first; the data-* values are what the filters below look at
+rows = "".join(
+    f'<tr data-rating="{rating(r["before"])}" data-late="{int(r["late"] > 0)}">'
+    f'<td>{escape(r["id"])}</td><td>{escape(r["title"])}</td><td>{escape(r["owner"])}</td>'
+    f'<td>{score(r["before"])}</td><td>{score(r["after"])}</td><td>{escape(r["status"])}</td>'
+    f'<td>{r["due"]}{" (" + str(r["late"]) + " days late)" if r["late"] else ""}</td></tr>'
+    for r in sorted(risks, key=lambda r: (-r["before"], r["id"])))
+options = "".join(f"<option>{escape(name)}</option>" for name, _ in reversed(bands))
+
+SCRIPT = """
+const box = document.getElementById("find"), level = document.getElementById("level"), late = document.getElementById("late");
+const rows = [...document.querySelectorAll("#risks tbody tr")];
+function filter() {
+  const words = box.value.toLowerCase().trim();
+  let shown = 0;
+  for (const row of rows) {
+    const show = row.textContent.toLowerCase().includes(words)
+      && (!level.value || row.dataset.rating === level.value) && (!late.checked || row.dataset.late === "1");
+    row.hidden = !show;
+    shown += show;
+  }
+  document.getElementById("count").textContent = shown + " of " + rows.length + " risks";
+}
+for (const input of [box, level, late]) input.addEventListener("input", filter);
+filter();
 """
-(out / "risk-dashboard.html").write_text(html)
+
+body = f"""<div class="tiles">{tiles}</div>
+<h2>Risks</h2>
+<div class="filters">
+<input type="search" id="find" placeholder="Search risk, owner or status" aria-label="Search risks">
+<label>Rating before treatment <select id="level"><option value="">All</option>{options}</select></label>
+<label><input type="checkbox" id="late"> Overdue only</label>
+<span class="dim" id="count" role="status"></span>
+</div>
+<div class="scroll"><table id="risks">
+<thead><tr><th>ID</th><th>Risk</th><th>Owner</th><th>Before</th><th>After</th><th>Status</th><th>Fix due</th></tr></thead>
+<tbody>{rows}</tbody></table></div>
+<h2>Heatmap</h2>
+<div class="card"><img src="heatmap.png" alt="Likelihood and impact of each risk, before and after treatment"></div>
+<h2>Before and after treatment</h2>
+<div class="card"><img src="movement.png" alt="Score of each risk before and after treatment, with the risk appetite line"></div>
+<h2>Open risks per owner</h2>
+<div class="card"><img src="owners.png" alt="Number of open risks per owner"></div>
+<p><a href="kpi-kri.html">KPI and KRI dashboard</a></p>
+<script>{SCRIPT}</script>"""
+(out / "risk-dashboard.html").write_text(
+    page("Risk dashboard", f"As of {today}. Source: {register.name}", body), encoding="utf-8")
 print(f"{len(risks)} risks, {kpis[1][1]} open, {len(late)} overdue on {today}")
