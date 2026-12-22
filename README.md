@@ -16,6 +16,20 @@ real and sourced from the internet; the risks, scores, owners and dates are made
 | `evidence/` | Public data behind the likelihood scores |
 | `grundschutz/` | Risks mapped to BSI IT-Grundschutz |
 
+## What it looks like
+
+The risk dashboard lists every risk, worst first. You can search it, pick a
+rating or show only overdue fixes. All scores and dates are made up.
+
+![Risk dashboard with totals, filters and the risk table](docs/risk-dashboard.svg)
+
+The KPI and KRI page marks each indicator OK or ACTION against its target.
+
+![KPI and KRI dashboard](docs/kpi-kri.svg)
+
+To use the filters, download the repo and open
+`dashboard/output/risk-dashboard.html` in a browser.
+
 ## Run
 
 ```bash
