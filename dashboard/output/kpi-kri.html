@@ -1,14 +1,37 @@
 <!doctype html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KPI and KRI dashboard</title>
 <style>
-body { font-family: Arial; max-width: 800px; margin: 20px auto; padding: 0 16px; }
-table { border-collapse: collapse; width: 100%; }
-td, th { border: 1px solid black; padding: 4px 8px; text-align: left; }
+:root { --ink: #1d2430; --dim: #5a6474; --line: #d8dee6; --bg: #f5f7f9; --card: #ffffff; --link: #0b5cad; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, Arial, sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 24px 18px 48px; }
+h1 { font-size: 25px; margin: 0; } h2 { font-size: 18px; margin: 30px 0 10px; }
+.dim { color: var(--dim); } a { color: var(--link); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 16px; }
+.tile, .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+.tile b { display: block; font-size: 25px; font-variant-numeric: tabular-nums; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; background: var(--card); }
+th, td { border-bottom: 1px solid var(--line); padding: 7px 10px; text-align: left; vertical-align: top; }
+th { background: #eef1f5; font-size: 13px; }
+.tag { display: inline-block; min-width: 72px; padding: 1px 8px; border-radius: 4px; text-align: center; font-size: 13px; white-space: nowrap; }
+.filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 10px; }
+input[type=search], select { font: inherit; padding: 6px 9px; border: 1px solid #8d98a7; border-radius: 6px; background: #fff; color: inherit; }
+input[type=search] { min-width: 230px; }
+img { width: 100%; height: auto; display: block; }
 </style>
+</head>
+<body><main>
 <h1>KPI and KRI dashboard</h1>
-<p>As of 2026-11-21. Data from the risk register, the SoA and the BIA.</p>
+<p class="dim">As of 2026-12-22. Data from the risk register, the SoA and the BIA.</p>
 <h2>KPIs: how the security work is going</h2>
-<table><tr><th>Indicator</th><th>Now</th><th>Target</th><th></th></tr><tr><td>Open risks with the fix on time</td><td>71%</td><td>>= 80%</td><td><b>ACTION</b></td></tr><tr><td>Applicable controls fully implemented</td><td>23%</td><td>>= 50%</td><td><b>ACTION</b></td></tr><tr><td>Applicable controls at least partly in place</td><td>80%</td><td>>= 80%</td><td>OK</td></tr><tr><td>BIA actions done</td><td>0 of 7</td><td>all</td><td><b>ACTION</b></td></tr></table>
+<div class="scroll"><table><thead><tr><th>Indicator</th><th>Now</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Open risks with the fix on time</td><td>65%</td><td>&gt;= 80%</td><td><span class="tag" style="background:#C00000;color:#ffffff">ACTION</span></td></tr><tr><td>Applicable controls fully implemented</td><td>23%</td><td>&gt;= 50%</td><td><span class="tag" style="background:#C00000;color:#ffffff">ACTION</span></td></tr><tr><td>Applicable controls at least partly in place</td><td>80%</td><td>&gt;= 80%</td><td><span class="tag" style="background:#C6EFCE;color:#1d2430">OK</span></td></tr><tr><td>BIA actions done</td><td>0 of 7</td><td>all</td><td><span class="tag" style="background:#C00000;color:#ffffff">ACTION</span></td></tr></tbody></table></div>
 <h2>KRIs: warning signs</h2>
-<table><tr><th>Indicator</th><th>Now</th><th>Target</th><th></th></tr><tr><td>Open risks above appetite (before treatment)</td><td>13</td><td><= 5</td><td><b>ACTION</b></td></tr><tr><td>Risks still above appetite after treatment</td><td>0</td><td>0</td><td>OK</td></tr><tr><td>Overdue fixes on high or critical risks</td><td>5</td><td>0</td><td><b>ACTION</b></td></tr><tr><td>Longest overdue fix (days)</td><td>113</td><td><= 30</td><td><b>ACTION</b></td></tr><tr><td>Risks where half or more of the controls are weak</td><td>4</td><td><= 2</td><td><b>ACTION</b></td></tr><tr><td>Exam system recovery gap (hours over RTO)</td><td>48</td><td>0</td><td><b>ACTION</b></td></tr><tr><td>Exam data loss gap (hours over RPO)</td><td>23</td><td>0</td><td><b>ACTION</b></td></tr></table>
+<div class="scroll"><table><thead><tr><th>Indicator</th><th>Now</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Open risks above appetite (before treatment)</td><td>13</td><td>&lt;= 5</td><td><span class="tag" style="background:#C00000;color:#ffffff">ACTION</span></td></tr><tr><td>Risks still above appetite after treatment</td><td>0</td><td>0</td><td><span class="tag" style="background:#C6EFCE;color:#1d2430">OK</span></td></tr><tr><td>Overdue fixes on high or critical risks</td><td>6</td><td>0</td><td><span class="tag" style="background:#C00000;color:#ffffff">ACTION</span></td></tr><tr><td>Longest overdue fix (days)</td><td>144</td><td>&lt;= 30</td><td><span class="tag" style="background:#C00000;color:#ffffff">ACTION</span></td></tr><tr><td>Risks where half or more of the controls are weak</td><td>4</td><td>&lt;= 2</td><td><span class="tag" style="background:#C00000;color:#ffffff">ACTION</span></td></tr><tr><td>Exam system recovery gap (hours over RTO)</td><td>48</td><td>0</td><td><span class="tag" style="background:#C00000;color:#ffffff">ACTION</span></td></tr><tr><td>Exam data loss gap (hours over RPO)</td><td>23</td><td>0</td><td><span class="tag" style="background:#C00000;color:#ffffff">ACTION</span></td></tr></tbody></table></div>
+<p><a href="risk-dashboard.html">Risk dashboard</a></p>
+</main></body>
+</html>
