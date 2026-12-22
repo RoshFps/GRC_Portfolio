@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 820" width="1080" height="820" role="img" aria-label="Risk dashboard with totals, filters and the risk table"><title>Risk dashboard with totals, filters and the risk table</title><style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;white-space:pre}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style><rect width="1080" height="820" fill="#f5f7f9"/><rect x="0" y="0" width="1080" height="3432.5" fill="#f5f7f9"/>
+<text x="38" y="50.8" font-size="25" font-weight="700" fill="#1d2430" textLength="188.6">Risk dashboard</text>
+<text x="38" y="92.3" font-size="15" fill="#5a6474" textLength="452.7">As of 2026-12-22. Source: saarland-university-risk-register.xlsx</text>
+<rect x="38.5" y="115.5" width="191.8" height="85" rx="8" fill="#ffffff" stroke="#d8dee6" stroke-width="1"/>
+<text x="53" y="154.8" font-size="25" font-weight="700" fill="#1d2430" style="font-variant-numeric:tabular-nums" textLength="32.3">18</text>
+<text x="53" y="181.3" font-size="15" fill="#5a6474" textLength="37.4">Risks</text>
+<rect x="241.3" y="115.5" width="191.8" height="85" rx="8" fill="#ffffff" stroke="#d8dee6" stroke-width="1"/>
+<text x="255.8" y="154.8" font-size="25" font-weight="700" fill="#1d2430" style="font-variant-numeric:tabular-nums" textLength="32.3">17</text>
+<text x="255.8" y="181.3" font-size="15" fill="#5a6474" textLength="38.3">Open</text>
+<rect x="444.1" y="115.5" width="191.8" height="85" rx="8" fill="#ffffff" stroke="#d8dee6" stroke-width="1"/>
+<text x="458.6" y="154.8" font-size="25" font-weight="700" fill="#1d2430" style="font-variant-numeric:tabular-nums" textLength="16.2">6</text>
+<text x="458.6" y="181.3" font-size="15" fill="#5a6474" textLength="60.6">Overdue</text>
+<rect x="646.9" y="115.5" width="191.8" height="85" rx="8" fill="#ffffff" stroke="#d8dee6" stroke-width="1"/>
+<text x="661.4" y="154.8" font-size="25" font-weight="700" fill="#1d2430" style="font-variant-numeric:tabular-nums" textLength="32.3">13</text>
+<text x="661.4" y="181.3" font-size="15" fill="#5a6474" textLength="153.7">High or critical before</text>
+<rect x="849.7" y="115.5" width="191.8" height="85" rx="8" fill="#ffffff" stroke="#d8dee6" stroke-width="1"/>
+<text x="864.2" y="154.8" font-size="25" font-weight="700" fill="#1d2430" style="font-variant-numeric:tabular-nums" textLength="16.2">0</text>
+<text x="864.2" y="181.3" font-size="15" fill="#5a6474" textLength="140.2">High or critical after</text>
+<text x="38" y="250.8" font-size="18" font-weight="700" fill="#1d2430" textLength="47.3">Risks</text>
+<rect x="38.5" y="268.5" width="259" height="35.5" rx="6" fill="#ffffff" stroke="#8d98a7" stroke-width="1"/>
+<text x="48" y="291.5" font-size="15" fill="#757575" textLength="198.5">Search risk, owner or status</text>
+<text x="310" y="291.5" font-size="15" fill="#1d2430" textLength="167.4">Rating before treatment</text>
+<rect x="482.1" y="269.3" width="97" height="34" rx="6" fill="#ffffff" stroke="#8d98a7" stroke-width="1"/>
+<text x="495.6" y="291.5" font-size="15" fill="#1d2430" textLength="17.6">All</text>
+<path d="M561.6 284.3l4 4 4-4" fill="none" stroke="#1d2430" stroke-width="1.6"/>
+<rect x="596.1" y="278.5" width="12" height="12" rx="2" fill="#fff" stroke="#767676"/>
+<text x="615.8" y="290.8" font-size="15" fill="#1d2430" textLength="94.8">Overdue only</text>
+<text x="722.6" y="290.8" font-size="15" fill="#5a6474" textLength="91.5">18 of 18 risks</text>
+<rect x="38" y="314.5" width="1004" height="1092" fill="#ffffff"/>
+<rect x="38" y="314.5" width="48.8" height="34" fill="#eef1f5"/>
+<rect x="38" y="347.5" width="48.8" height="1" fill="#d8dee6"/>
+<text x="48" y="335.1" font-size="13" font-weight="700" fill="#1d2430" textLength="13">ID</text>
+<rect x="86.8" y="314.5" width="338.1" height="34" fill="#eef1f5"/>
+<rect x="86.8" y="347.5" width="338.1" height="1" fill="#d8dee6"/>
+<text x="96.8" y="335.1" font-size="13" font-weight="700" fill="#1d2430" textLength="26.9">Risk</text>
+<rect x="424.9" y="314.5" width="188" height="34" fill="#eef1f5"/>
+<rect x="424.9" y="347.5" width="188" height="1" fill="#d8dee6"/>
+<text x="434.9" y="335.1" font-size="13" font-weight="700" fill="#1d2430" textLength="42.2">Owner</text>
+<rect x="613" y="314.5" width="98.9" height="34" fill="#eef1f5"/>
+<rect x="613" y="347.5" width="98.9" height="1" fill="#d8dee6"/>
+<text x="623" y="335.1" font-size="13" font-weight="700" fill="#1d2430" textLength="41.9">Before</text>
+<rect x="711.9" y="314.5" width="97.2" height="34" fill="#eef1f5"/>
+<rect x="711.9" y="347.5" width="97.2" height="1" fill="#d8dee6"/>
+<text x="721.9" y="335.1" font-size="13" font-weight="700" fill="#1d2430" textLength="31.9">After</text>
+<rect x="809.1" y="314.5" width="94" height="34" fill="#eef1f5"/>
+<rect x="809.1" y="347.5" width="94" height="1" fill="#d8dee6"/>
+<text x="819.1" y="335.1" font-size="13" font-weight="700" fill="#1d2430" textLength="41">Status</text>
+<rect x="903.2" y="314.5" width="138.8" height="34" fill="#eef1f5"/>
+<rect x="903.2" y="347.5" width="138.8" height="1" fill="#d8dee6"/>
+<text x="913.2" y="335.1" font-size="13" font-weight="700" fill="#1d2430" textLength="45.8">Fix due</text>
+<rect x="38" y="407.5" width="48.8" height="1" fill="#d8dee6"/>
+<text x="48" y="371.8" font-size="15" fill="#1d2430" textLength="25.2">R01</text>
+<rect x="86.8" y="407.5" width="338.1" height="1" fill="#d8dee6"/>
+<text x="96.8" y="371.8" font-size="15" fill="#1d2430" textLength="284.9">Ransomware on central IT infrastructure</text>
+<rect x="424.9" y="407.5" width="188" height="1" fill="#d8dee6"/>
+<text x="434.9" y="371.8" font-size="15" fill="#1d2430" textLength="149.9">Head of University IT</text>
+<text x="434.9" y="394.3" font-size="15" fill="#1d2430" textLength="87.4">Centre (HIZ)</text>
+<rect x="613" y="407.5" width="98.9" height="1" fill="#d8dee6"/>
+<rect x="623" y="357" width="78.9" height="21.5" rx="4" fill="#c00000"/>
+<text x="631" y="371.6" font-size="13" fill="#ffffff" textLength="62.9">20 Critical</text>
+<rect x="711.9" y="407.5" width="97.2" height="1" fill="#d8dee6"/>
+<rect x="721.9" y="357" width="77.2" height="21.5" rx="4" fill="#ffe699"/>
+<text x="729.9" y="371.6" font-size="13" fill="#1d2430" textLength="61.2">8 Medium</text>
+<rect x="809.1" y="407.5" width="94" height="1" fill="#d8dee6"/>
+<text x="819.1" y="371.8" font-size="15" fill="#1d2430" textLength="12.9">In</text>
+<text x="819.1" y="394.3" font-size="15" fill="#1d2430" textLength="62.8">progress</text>
+<rect x="903.2" y="407.5" width="138.8" height="1" fill="#d8dee6"/>
+<text x="913.2" y="371.8" font-size="15" fill="#1d2430" textLength="81.3">2026-12-31</text>
+<rect x="38" y="467.5" width="48.8" height="1" fill="#d8dee6"/>
+<text x="48" y="431.8" font-size="15" fill="#1d2430" textLength="28.4">R06</text>
+<rect x="86.8" y="467.5" width="338.1" height="1" fill="#d8dee6"/>
+<text x="96.8" y="431.8" font-size="15" fill="#1d2430" textLength="317.7">Unpatched servers run by institutes (shadow</text>
+<text x="96.8" y="454.3" font-size="15" fill="#1d2430" textLength="19.2">IT)</text>
+<rect x="424.9" y="467.5" width="188" height="1" fill="#d8dee6"/>
+<text x="434.9" y="431.8" font-size="15" fill="#1d2430" textLength="36.1">CISO</text>
+<rect x="613" y="467.5" width="98.9" height="1" fill="#d8dee6"/>
+<rect x="623" y="417" width="76.2" height="21.5" rx="4" fill="#c00000"/>
+<text x="631" y="431.6" font-size="13" fill="#ffffff" textLength="60.2">16 Critical</text>
+<rect x="711.9" y="467.5" width="97.2" height="1" fill="#d8dee6"/>
+<rect x="721.9" y="417" width="77.2" height="21.5" rx="4" fill="#ffe699"/>
+<text x="729.9" y="431.6" font-size="13" fill="#1d2430" textLength="61.2">6 Medium</text>
+<rect x="809.1" y="467.5" width="94" height="1" fill="#d8dee6"/>
+<text x="819.1" y="431.8" font-size="15" fill="#1d2430" textLength="38.3">Open</text>
+<rect x="903.2" y="467.5" width="138.8" height="1" fill="#d8dee6"/>
+<text x="913.2" y="431.8" font-size="15" fill="#1d2430" textLength="83.7">2026-07-31</text>
+<text x="913.2" y="454.3" font-size="15" fill="#1d2430" textLength="104">(144 days late)</text>
+<rect x="38" y="527.5" width="48.8" height="1" fill="#d8dee6"/>
+<text x="48" y="491.8" font-size="15" fill="#1d2430" textLength="24.9">R15</text>
+<rect x="86.8" y="527.5" width="338.1" height="1" fill="#d8dee6"/>
+<text x="96.8" y="491.8" font-size="15" fill="#1d2430" textLength="176.4">Attacks detected too late</text>
+<rect x="424.9" y="527.5" width="188" height="1" fill="#d8dee6"/>
+<text x="434.9" y="491.8" font-size="15" fill="#1d2430" textLength="36.1">CISO</text>
+<rect x="613" y="527.5" width="98.9" height="1" fill="#d8dee6"/>
+<rect x="623" y="477" width="76.2" height="21.5" rx="4" fill="#c00000"/>
+<text x="631" y="491.6" font-size="13" fill="#ffffff" textLength="60.2">16 Critical</text>
+<rect x="711.9" y="527.5" width="97.2" height="1" fill="#d8dee6"/>
+<rect x="721.9" y="477" width="77.2" height="21.5" rx="4" fill="#ffe699"/>
+<text x="729.9" y="491.6" font-size="13" fill="#1d2430" textLength="61.2">6 Medium</text>
+<rect x="809.1" y="527.5" width="94" height="1" fill="#d8dee6"/>
+<text x="819.1" y="491.8" font-size="15" fill="#1d2430" textLength="12.9">In</text>
+<text x="819.1" y="514.3" font-size="15" fill="#1d2430" textLength="62.8">progress</text>
+<rect x="903.2" y="527.5" width="138.8" height="1" fill="#d8dee6"/>
+<text x="913.2" y="491.8" font-size="15" fill="#1d2430" textLength="113.1">2026-09-15 (98</text>
+<text x="913.2" y="514.3" font-size="15" fill="#1d2430" textLength="68.8">days late)</text>
+<rect x="38" y="587.5" width="48.8" height="1" fill="#d8dee6"/>
+<text x="48" y="551.8" font-size="15" fill="#1d2430" textLength="28.3">R02</text>
+<rect x="86.8" y="587.5" width="338.1" height="1" fill="#d8dee6"/>
+<text x="96.8" y="551.8" font-size="15" fill="#1d2430" textLength="259.2">Phishing and theft of staff or student</text>
+<text x="96.8" y="574.3" font-size="15" fill="#1d2430" textLength="78">credentials</text>
+<rect x="424.9" y="587.5" width="188" height="1" fill="#d8dee6"/>
+<text x="434.9" y="551.8" font-size="15" fill="#1d2430" textLength="36.1">CISO</text>
+<rect x="613" y="587.5" width="98.9" height="1" fill="#d8dee6"/>
+<rect x="623" y="537" width="76" height="21.5" rx="4" fill="#c00000"/>
+<text x="631" y="551.5" font-size="13" fill="#ffffff" textLength="60">15 Critical</text>
+<rect x="711.9" y="587.5" width="97.2" height="1" fill="#d8dee6"/>
+<rect x="721.9" y="537" width="77.2" height="21.5" rx="4" fill="#ffe699"/>
+<text x="729.9" y="551.5" font-size="13" fill="#1d2430" textLength="61.2">6 Medium</text>
+<rect x="809.1" y="587.5" width="94" height="1" fill="#d8dee6"/>
+<text x="819.1" y="551.8" font-size="15" fill="#1d2430" textLength="12.9">In</text>
+<text x="819.1" y="574.3" font-size="15" fill="#1d2430" textLength="62.8">progress</text>
+<rect x="903.2" y="587.5" width="138.8" height="1" fill="#d8dee6"/>
+<text x="913.2" y="551.8" font-size="15" fill="#1d2430" textLength="116.4">2026-09-30 (83</text>
+<text x="913.2" y="574.3" font-size="15" fill="#1d2430" textLength="68.8">days late)</text>
+<rect x="38" y="647.5" width="48.8" height="1" fill="#d8dee6"/>
+<text x="48" y="611.8" font-size="15" fill="#1d2430" textLength="28.4">R03</text>
+<rect x="86.8" y="647.5" width="338.1" height="1" fill="#d8dee6"/>
+<text x="96.8" y="611.8" font-size="15" fill="#1d2430" textLength="221.2">Leak of sensitive research data</text>
+<rect x="424.9" y="647.5" width="188" height="1" fill="#d8dee6"/>
+<text x="434.9" y="611.8" font-size="15" fill="#1d2430" textLength="126.5">Vice President for</text>
+<text x="434.9" y="634.3" font-size="15" fill="#1d2430" textLength="66.3">Research</text>
+<rect x="613" y="647.5" width="98.9" height="1" fill="#d8dee6"/>
+<rect x="623" y="597" width="76" height="21.5" rx="4" fill="#c00000"/>
+<text x="631" y="611.5" font-size="13" fill="#ffffff" textLength="60">15 Critical</text>
+<rect x="711.9" y="647.5" width="97.2" height="1" fill="#d8dee6"/>
+<rect x="721.9" y="597" width="77.2" height="21.5" rx="4" fill="#ffe699"/>
+<text x="729.9" y="611.5" font-size="13" fill="#1d2430" textLength="61.2">8 Medium</text>
+<rect x="809.1" y="647.5" width="94" height="1" fill="#d8dee6"/>
+<text x="819.1" y="611.8" font-size="15" fill="#1d2430" textLength="57.3">Planned</text>
+<rect x="903.2" y="647.5" width="138.8" height="1" fill="#d8dee6"/>
+<text x="913.2" y="611.8" font-size="15" fill="#1d2430" textLength="84">2027-03-31</text>
+<rect x="38" y="707.5" width="48.8" height="1" fill="#d8dee6"/>
+<text x="48" y="671.8" font-size="15" fill="#1d2430" textLength="28.8">R04</text>
+<rect x="86.8" y="707.5" width="338.1" height="1" fill="#d8dee6"/>
+<text x="96.8" y="671.8" font-size="15" fill="#1d2430" textLength="305.3">Loss or theft of laptops and mobile devices</text>
+<rect x="424.9" y="707.5" width="188" height="1" fill="#d8dee6"/>
+<text x="434.9" y="671.8" font-size="15" fill="#1d2430" textLength="36.1">CISO</text>
+<rect x="613" y="707.5" width="98.9" height="1" fill="#d8dee6"/>
+<rect x="623" y="657" width="72" height="21.5" rx="4" fill="#f4b183"/>
+<text x="636.3" y="671.5" font-size="13" fill="#1d2430" textLength="45.3">12 High</text>
+<rect x="711.9" y="707.5" width="97.2" height="1" fill="#d8dee6"/>
+<rect x="721.9" y="657" width="72" height="21.5" rx="4" fill="#c6efce"/>
+<text x="739.1" y="671.5" font-size="13" fill="#1d2430" textLength="37.6">4 Low</text>
+<rect x="809.1" y="707.5" width="94" height="1" fill="#d8dee6"/>
+<text x="819.1" y="671.8" font-size="15" fill="#1d2430" textLength="12.9">In</text>
+<text x="819.1" y="694.3" font-size="15" fill="#1d2430" textLength="62.8">progress</text>
+<rect x="903.2" y="707.5" width="138.8" height="1" fill="#d8dee6"/>
+<text x="913.2" y="671.8" font-size="15" fill="#1d2430" textLength="116">2026-08-31 (113</text>
+<text x="913.2" y="694.3" font-size="15" fill="#1d2430" textLength="68.8">days late)</text>
+<rect x="38" y="767.5" width="48.8" height="1" fill="#d8dee6"/>
+<text x="48" y="731.8" font-size="15" fill="#1d2430" textLength="28.4">R09</text>
+<rect x="86.8" y="767.5" width="338.1" height="1" fill="#d8dee6"/>
+<text x="96.8" y="731.8" font-size="15" fill="#1d2430" textLength="291.5">Accounts not removed after people leave</text>
+<rect x="424.9" y="767.5" width="188" height="1" fill="#d8dee6"/>
+<text x="434.9" y="731.8" font-size="15" fill="#1d2430" textLength="130">Director of Human</text>
+<text x="434.9" y="754.3" font-size="15" fill="#1d2430" textLength="74.6">Resources</text>
+<rect x="613" y="767.5" width="98.9" height="1" fill="#d8dee6"/>
+<rect x="623" y="717" width="72" height="21.5" rx="4" fill="#f4b183"/>
+<text x="636.3" y="731.5" font-size="13" fill="#1d2430" textLength="45.3">12 High</text>
+<rect x="711.9" y="767.5" width="97.2" height="1" fill="#d8dee6"/>
+<rect x="721.9" y="717" width="72" height="21.5" rx="4" fill="#c6efce"/>
+<text x="739.1" y="731.5" font-size="13" fill="#1d2430" textLength="37.6">4 Low</text>
+<rect x="809.1" y="767.5" width="94" height="1" fill="#d8dee6"/>
+<text x="819.1" y="731.8" font-size="15" fill="#1d2430" textLength="12.9">In</text>
+<text x="819.1" y="754.3" font-size="15" fill="#1d2430" textLength="62.8">progress</text>
+<rect x="903.2" y="767.5" width="138.8" height="1" fill="#d8dee6"/>
+<text x="913.2" y="731.8" font-size="15" fill="#1d2430" textLength="109.6">2026-11-30 (22</text>
+<text x="913.2" y="754.3" font-size="15" fill="#1d2430" textLength="68.8">days late)</text>
+<rect x="38" y="827.5" width="48.8" height="1" fill="#d8dee6"/>
+<text x="48" y="791.8" font-size="15" fill="#1d2430" textLength="25.2">R10</text>
+<rect x="86.8" y="827.5" width="338.1" height="1" fill="#d8dee6"/>
+<text x="96.8" y="791.8" font-size="15" fill="#1d2430" textLength="221.1">Personal data exposed through</text>
+<text x="96.8" y="814.3" font-size="15" fill="#1d2430" textLength="184.5">misconfigured file sharing</text>
+<rect x="424.9" y="827.5" width="188" height="1" fill="#d8dee6"/>
+<text x="434.9" y="791.8" font-size="15" fill="#1d2430" textLength="162.1">Data Protection Officer</text>
+<rect x="613" y="827.5" width="98.9" height="1" fill="#d8dee6"/>
+<rect x="623" y="777" width="72" height="21.5" rx="4" fill="#f4b183"/>
+<text x="636.3" y="791.5" font-size="13" fill="#1d2430" textLength="45.3">12 High</text>
+<rect x="711.9" y="827.5" width="97.2" height="1" fill="#d8dee6"/>
+<rect x="721.9" y="777" width="77.2" height="21.5" rx="4" fill="#ffe699"/>
+<text x="729.9" y="791.5" font-size="13" fill="#1d2430" textLength="61.2">6 Medium</text>
+<rect x="809.1" y="827.5" width="94" height="1" fill="#d8dee6"/>
+<text x="819.1" y="791.8" font-size="15" fill="#1d2430" textLength="57.3">Planned</text>
+<rect x="903.2" y="827.5" width="138.8" height="1" fill="#d8dee6"/>
+<text x="913.2" y="791.8" font-size="15" fill="#1d2430" textLength="80.8">2027-01-31</text></svg>
